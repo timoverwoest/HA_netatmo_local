@@ -1,0 +1,1 @@
+# HA_netatmo_local
